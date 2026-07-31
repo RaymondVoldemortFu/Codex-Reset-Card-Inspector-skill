@@ -1,5 +1,5 @@
 interface:
-  display_name: "Codex 重置卡查询"
-  short_description: "通过本机只读接口查询 Codex 重置卡数量、准确过期时间与额度恢复时间"
+  display_name: "Codex Reset Card Inspector"
+  short_description: "Query Codex reset card count, exact expiration time, and quota recovery time via local read-only interface"
   default_prompt: "Use $codex-reset-card-inspector to inspect local Codex reset cards and report exact expiration times."
 
