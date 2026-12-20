@@ -1,5 +1,7 @@
 ﻿# Codex Reset Card Inspector · Codex 重置卡查询
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 Choose your language · 选择语言： [English](#english) | [中文](#中文)
 
 ---
@@ -146,7 +148,7 @@ into public issues without redacting values.
 
 ## License
 
-[MIT](LICENSE)
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)
 
 </details>
 
@@ -288,6 +290,6 @@ python .\skill\scripts\inspect_reset_cards.py --date 2026-08-01
 
 ## 许可证
 
-[MIT](LICENSE)
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)
 
 </details>
